@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/gire-wordmark-white.svg">
-    <img src="docs/readme/gire-wordmark-black.svg" alt="Gire" height="72">
+    <source media="(prefers-color-scheme: dark)" srcset="logo/gire-logo-white.svg">
+    <img src="logo/gire-logo-black.svg" alt="Gire" height="72">
   </picture>
 </p>
 
@@ -70,4 +70,4 @@ During the beta, using Gire sends usage and error reports to our server, on ever
 
 ---
 
-<sub>This is the public page of Gire: the source code is not here. Gire is not affiliated with Adobe, Figma, Penpot or GitHub. Help: <a href="mailto:support@gire.io">support@gire.io</a></sub>
+<sub>This is the public page of Gire: the source code is not here. The logo files are in [logo](logo). Gire is not affiliated with Adobe, Figma, Penpot or GitHub. Help: <a href="mailto:support@gire.io">support@gire.io</a></sub>
